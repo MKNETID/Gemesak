@@ -1,12 +1,12 @@
 V3.1.4
-+ Added a "Local Folder" option to Cloud Redirect (with Change Folder + automatic Steam folder detection).
++ Added a "Local Folder" option to Cloud Redirect.
 + Cloud Redirect now defaults to Local Folder when the config is first created.
-+ Core update now runs after the app opens, with a progress toast (spinning circle -> check) and per-file steps.
++ Core update now runs after the app opens, with a progress toast and per-file steps.
 + The "close Steam" prompt now appears only once per check.
-+ Added an "Auto Update Core" toggle in Settings (when off, it checks silently without updating).
++ Added an "Auto Update Core" toggle in Settings.
 + Reworked the Core panel: "Check for Update" button and per-core status icons.
 + Added game price, installed size, and DRM (Denuvo / 3rd-party) info to game details.
-+ Fixed images not showing until hover/scroll on Home, Library, Cloud, Bypass, Denuvo, Add, and Settings.
++ Fixed images not showing until hover/scroll.
 + Changed the app theme color to violet.
 - Removed the "Online Fix" button from the Library menu.
 
