@@ -1,3 +1,9 @@
+V3.1.5
++ Add and Library now detect both the config/lua and config/stplug-in folders.
++ Fetch/install writes the .lua file to both folders.
++ Remove deletes the .lua file from both folders.
++ A game is shown as installed (Remove button) if it exists in either folder.
+
 V3.1.4
 + Added a "Local Folder" option to Cloud Redirect.
 + Cloud Redirect now defaults to Local Folder when the config is first created.
