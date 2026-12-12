@@ -1,3 +1,7 @@
+V3.1.6
++ Added "Reset Application" in Settings to delete all games, cores, files, and folders created by the application.
++ Fixed some game thumbnails not showing in Add search results.
+
 V3.1.5
 + Add and Library now detect both the config/lua and config/stplug-in folders.
 + Fetch/install writes the .lua file to both folders.
